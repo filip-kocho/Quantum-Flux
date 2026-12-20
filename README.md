@@ -92,4 +92,6 @@ Part of **[Tekton Games](https://filip-kocho.github.io/tekton-games/)**, a colle
 
 ## Credits and license
 
+Music: "Space Echo" by Centurion_of_war, CC0: [assets/CREDITS.txt](assets/CREDITS.txt).
+
 Game design, rules and artwork © Filip Kochoski. All rights reserved. You are welcome to play; please ask before reusing or redistributing any part of it.

@@ -317,7 +317,7 @@ function toggleSfx() {
 function startMusic() {
   if (audioState.musicEnabled) return;
   if (!audioState.musicElement) {
-    const audio = new Audio("assets/quantum-flux-music.mp3");
+    const audio = new Audio("assets/quantum-flux-music.ogg");
     audio.loop = true;
     audio.volume = 0.22;
     audio.preload = "auto";

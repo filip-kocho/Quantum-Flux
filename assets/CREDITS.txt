@@ -1,0 +1,7 @@
+Music in Quantum Flux
+
+quantum-flux-music.ogg  "Space Echo" by Centurion_of_war
+  https://opengameart.org/content/space-echo
+  CC0 1.0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+
+The sound effects are synthesised in app.js.
